@@ -6,7 +6,7 @@
 5. Set AI Attack Damage to 100%
 6. Set Complete Research to Yes
 7. Set Player 2 to Expert
-8. Set Player 1 and Player 2 to the races you want to test, so the proper upgrades are applied. Note that Kushan/Taiidan units can be tested using any race and they will function the same (other than likely not using the special abilities of the Heavy Corvette and Missile Destroyer).
+8. Set Player 1 and Player 2 to the races you want to test, so the proper upgrades are applied. Note that Kushan/Taiidan units can be tested using any race and they will function the same (other than not using the Heavy Corvette and Missile Destroyer special attacks).
 9. Test each match-up equally between P1 vs P2 and P2 vs P1. P1 is favored for unknown reasons.
 
 ## Old Info
