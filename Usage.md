@@ -1,4 +1,5 @@
 ## Instructions
+Note: This currently only works with the internal developer build of Homeworld Remastered.
 1. Use the -balance command line parameter to enable the in game balance screen
 2. Select the Developer Combat Park map
 3. Set Starting Resources to Low, to prevent Player 2 from building units from the Vaygr flagship
